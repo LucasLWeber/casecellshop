@@ -39,6 +39,14 @@ export class CheckoutService {
   }
 
   private validateQuantity(sku: string, inStock: number, incoming: number) {
+    if (incoming <= 0)
+      throw new BadRequestException(
+        `A quantidade informada para o SKU ${sku} deve ser maior que zero.`,
+      );
+
+    if (inStock === 0)
+      throw new BadRequestException(`SKU ${sku} está sem estoque.`);
+
     if (incoming > inStock)
       throw new BadRequestException(
         `SKU ${sku} não possui estoque suficiente para completar o checkout.`,
