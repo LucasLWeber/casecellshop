@@ -1,7 +1,5 @@
-import "./App.css";
-
 function App() {
-  return <>Grupo Supero</>;
+  return <p className="text-orange-600 text-3xl">Grupo Supero</p>;
 }
 
 export default App;
