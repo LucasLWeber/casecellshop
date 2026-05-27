@@ -32,5 +32,6 @@ Para o front-end deve ser implementados 2 telas principais, consumindo as inform
 
 - A criação do carrinho, deve ser construída via ContextAPI nativo do React. Cada nova iteração deve ser alterada diretamente no contexto, sendo ele responsável por gerenciar o estado global do carrinho. Não se preocupe neste primeiro momento com refresh e perca de sessão, caso haja problemas de conexão/refresh na página.
 - As telas devem ser construídas com React + Typescript + Tailwind para estilização.
+- O roteamento deve ser feito com o pacote react router dom.
 - Utilize o pacote react-toastify para tornar os feedbacks da aplicação e interações que foram feitas com o back-end.
 - Para interação com back-end utilize a biblioteca axios + tanstack query para realizar as consultas e mutações.
