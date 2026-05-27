@@ -1,19 +1,13 @@
-import { Controller, Get, Param, Post } from '@nestjs/common';
+import { Body, Controller, Post } from '@nestjs/common';
+import { CheckoutDto } from './dto';
+import { CheckoutService } from './service';
 
 @Controller('/checkout')
 export class CheckoutController {
-  @Get()
-  async listAll() {
-    return 'all';
-  }
-
-  @Get(':sku')
-  async listBySku(@Param('sku') sku: string) {
-    return sku;
-  }
+  constructor(private readonly checkoutService: CheckoutService) {}
 
   @Post()
-  async create() {
-    return 'teste';
+  async create(@Body() body: CheckoutDto[]) {
+    return this.checkoutService.create(body);
   }
 }
