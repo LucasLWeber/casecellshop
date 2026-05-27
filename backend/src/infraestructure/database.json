@@ -1,0 +1,56 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "sku": "ABC123",
+      "name": "IPhone 16e fosco",
+      "description": "Capinha para IPhone16e com suporte a carregação via indução.",
+      "quantity_in_stock": 100,
+      "color": "gray",
+      "unit_price": 5000,
+      "image_url": "/assets/ABC123.webp",
+      "created_at": "2022-12-20T00:00:00",
+      "updated_at": null,
+      "deleted_at": null
+    },
+    {
+      "id": "2",
+      "sku": "DEF456",
+      "name": "IPhone 16e cinza",
+      "description": "Capinha para IPhone 16e metálica.",
+      "quantity_in_stock": 80,
+      "color": "gray",
+      "unit_price": 3500,
+      "image_url": "/assets/DEF456.webp",
+      "created_at": "2022-12-20T00:00:00",
+      "updated_at": null,
+      "deleted_at": null
+    },
+    {
+      "id": "3",
+      "sku": "GHI789",
+      "name": "IPhone 16e preta e cinza",
+      "description": "Capinha para IPhone 16e com suporte a carregação via indução",
+      "quantity_in_stock": 60,
+      "color": "gray",
+      "unit_price": 3500,
+      "image_url": "/assets/GHI789.webp",
+      "created_at": "2022-12-20T00:00:00",
+      "updated_at": null,
+      "deleted_at": null
+    },
+    {
+      "id": "4",
+      "sku": "JKL012",
+      "name": "IPhone 16e cinza",
+      "description": "Capinha para IPhone 16e com detalhes pretos e vermelho",
+      "quantity_in_stock": 30,
+      "color": "gray",
+      "unit_price": 2500,
+      "image_url": "/assets/JKL012.webp",
+      "created_at": "2022-12-20T00:00:00",
+      "updated_at": null,
+      "deleted_at": null
+    }
+  ]
+}
