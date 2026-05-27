@@ -13,7 +13,7 @@ Eles devem ser separados por módulos dentro da aplicação: módulo de `checkou
 
 ### Products
 
-A entidade products deve conter os atributos: id, sku, quantity_in_stock, color, unit_price (in cents), image_url, created_at, updated_at, deleted_at
+A entidade products deve conter os atributos: id, sku, name, description, quantity_in_stock, color, unit_price (in cents), image_url, created_at, updated_at, deleted_at
 
 ### Checkout
 
