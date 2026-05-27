@@ -4,3 +4,6 @@ Baseado na documentação atual localizada em @docs/ me ajude a escrever cenári
 
 # Prompt 2:
 Estou configurando o dto para criação do endpoint de checkout, estou usando o pacote 'class-validator' mas estou enfrentando esteerro: Property 'sku' has no initializer and is not definitely assigned in the constructor.ts(2564) (property) CheckoutDto.sku: string. Me ajude a corrigir, a implementação e contexto que você precisa está inserido no módulo @backend/src/modules/checkout/  
+
+# Prompt 3: 
+Estou enfrentando um erro de injeção de módulos do ProductModule no CheckoutModule, analize o arquivo @backend/src/modules/checkout/module.ts o erro é este: [Nest] 409592  - 27/05/2026, 18:14:33   ERROR [ExceptionHandler] UnknownDependenciesException [Error]: Nest can't resolve dependencies of the CheckoutService (?). Please make sure that the      argument ProductService at index [0] is available in the CheckoutModule module.    

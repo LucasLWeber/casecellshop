@@ -7,5 +7,6 @@ import { ProductRepository } from './repository';
   imports: [],
   controllers: [ProductController],
   providers: [ProductService, ProductRepository],
+  exports: [ProductService],
 })
 export class ProductModule {}
