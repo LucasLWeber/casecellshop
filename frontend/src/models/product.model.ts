@@ -7,7 +7,7 @@ export interface IProduct {
   color: string;
   unit_price: number;
   formated_unit_price: string;
-  image_url: number;
+  image_url: string;
   created_at: Date;
   updated_at: Date | null;
   deleted_at: Date | null;
