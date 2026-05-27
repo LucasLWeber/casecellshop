@@ -8,6 +8,6 @@ export interface Product {
   unit_price: number;
   image_url: string;
   created_at: Date;
-  updated_at: Date;
-  deleted_at: Date;
+  updated_at: Date | null;
+  deleted_at: Date | null;
 }
