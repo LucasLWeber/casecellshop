@@ -7,3 +7,6 @@ Estou configurando o dto para criação do endpoint de checkout, estou usando o 
 
 # Prompt 3: 
 Estou enfrentando um erro de injeção de módulos do ProductModule no CheckoutModule, analize o arquivo @backend/src/modules/checkout/module.ts o erro é este: [Nest] 409592  - 27/05/2026, 18:14:33   ERROR [ExceptionHandler] UnknownDependenciesException [Error]: Nest can't resolve dependencies of the CheckoutService (?). Please make sure that the      argument ProductService at index [0] is available in the CheckoutModule module.    
+
+# Prompt 4:
+Baseado no arquivo @docs/test-cases.md vamos implementar testes unitários conforme a descrição do arquivo. Caso seja necessário, vamos terminar de configurar o projeto para que a execucação dos testes sejam efetuadas via commando npm.
