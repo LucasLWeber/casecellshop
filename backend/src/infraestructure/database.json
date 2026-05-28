@@ -8,7 +8,7 @@
       "quantity_in_stock": 100,
       "color": "gray",
       "unit_price": 5000,
-      "image_url": "/assets/ABC123.webp",
+      "image_url": "http://localhost:3000/assets/ABC123.webp",
       "created_at": "2022-12-20T00:00:00",
       "updated_at": null,
       "deleted_at": null
@@ -21,7 +21,7 @@
       "quantity_in_stock": 80,
       "color": "gray",
       "unit_price": 3500,
-      "image_url": "/assets/DEF456.webp",
+      "image_url": "http://localhost:3000/assets/DEF456.webp",
       "created_at": "2022-12-20T00:00:00",
       "updated_at": null,
       "deleted_at": null
@@ -34,7 +34,7 @@
       "quantity_in_stock": 60,
       "color": "gray",
       "unit_price": 3500,
-      "image_url": "/assets/GHI789.webp",
+      "image_url": "http://localhost:3000/assets/GHI789.webp",
       "created_at": "2022-12-20T00:00:00",
       "updated_at": null,
       "deleted_at": null
@@ -47,7 +47,7 @@
       "quantity_in_stock": 30,
       "color": "gray",
       "unit_price": 2500,
-      "image_url": "/assets/JKL012.webp",
+      "image_url": "http://localhost:3000/assets/JKL012.webp",
       "created_at": "2022-12-20T00:00:00",
       "updated_at": null,
       "deleted_at": null
