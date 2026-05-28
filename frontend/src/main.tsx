@@ -9,7 +9,7 @@ import "react-toastify/dist/ReactToastify.css";
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <TanstackQueryProvider>
-      <ToastContainer />
+      <ToastContainer position="top-right" />
       <App />
     </TanstackQueryProvider>
   </StrictMode>,
