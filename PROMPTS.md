@@ -1,5 +1,4 @@
 # Prompt 1:
-
 Baseado na documentação atual localizada em @docs/ me ajude a escrever cenários de teste, presente no arquivo que está sendo construído em @docs/test-cases.md    
 
 # Prompt 2:
@@ -10,3 +9,6 @@ Estou enfrentando um erro de injeção de módulos do ProductModule no CheckoutM
 
 # Prompt 4:
 Baseado no arquivo @docs/test-cases.md vamos implementar testes unitários conforme a descrição do arquivo. Caso seja necessário, vamos terminar de configurar o projeto para que a execucação dos testes sejam efetuadas via commando npm.
+
+# Prompt 5:
+Agora, baseado na documentação construída em @docs/ vamos iniciar o desenvolvimento das telas do frontend. Peço que você me dê um norte, e tenha ideais de UX, codificando de maneira estática, ainda sem integração, as telas. Pense em uma ux moderna, acessível e responsiva.   
