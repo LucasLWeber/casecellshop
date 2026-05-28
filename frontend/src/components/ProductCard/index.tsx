@@ -26,7 +26,7 @@ export default function ProductCard({ product }: Props) {
       </div>
 
       <div className="flex flex-col flex-1 p-4 gap-3">
-        <div className="flex items-start justify-between gap-2">
+        <div className="flex flex-col items-start justify-between gap-2">
           <h2 className="text-sm font-semibold text-(--text-h) leading-tight line-clamp-2 flex-1">
             {product.name}
           </h2>
